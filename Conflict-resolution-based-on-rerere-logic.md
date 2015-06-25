@@ -2,4 +2,4 @@ This page is for my purpose only, it's not a public documentation. I just need t
 
 Given a conflict between refs A0 and B0. A simple merge gives a working tree W0 in a conflict state (with conflict markers <<<<<<< ======= >>>>>>>). Let's call R the merge commit resulting of the merge between A0 and B0.
 
-The resolution R will be stored under a ref that needs to identify the conflict so it will be easily found and reused. The working tree will be different between W0 the moment where a new merge will be computed, let's call this working tree W1.
+The resolution R will be stored under a ref that needs to identify the conflict so it will be easily found and reused. The working tree will be different between W0 the moment where a new merge will be computed, let's call this working tree W1. Thus, the ref that will hold R needs to identify precisely what's in conflict in W. We will use the content between conflict markers for that. There's a function in hash-conflict for this purpose, that computes a sha1 of the content between conflict markers.
