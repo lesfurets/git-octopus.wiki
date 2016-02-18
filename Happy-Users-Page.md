@@ -1,15 +1,6 @@
 # Happy User Page 
 
-Here is the place to declare your usage of Git Octopus and how your using it. Ideally we'd be happy to know:
-* **Number of repos with git-octopus**: 
-* **Number of coders interacting**: 
-* **Number of branches in parallel**: 
-* **Branches Pattern**: 
-* **Specific Git setup**: 
-* **Main satisfactions**: 
-* **Main pain points**: 
-* **Next best feature**: 
-* **Fun facts**: 
+Here is the place to declare your usage of Git Octopus and how your using it.
 
 # LesFurets.com
 
@@ -48,3 +39,7 @@ Facts:
 * **Main pain points**: 
 * **Next best feature**: 
 * **Fun facts**: 
+
+Post this as an issue if wiki is not opened for modification/comment
+
+Thank you !
