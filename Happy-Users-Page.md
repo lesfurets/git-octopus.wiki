@@ -23,6 +23,21 @@ Facts:
 * **Next best feature**: 1 repo for releases (push to deploy)
 * **Fun facts**: No yet (guys I need your input !)
 
+# Societe Generale CIB : Star application 
+
+Quotes:
+> Coming sun.
+
+Facts:
+* **Number of repos with git-octopus**: 1 
+* **Number of coders interacting**: 20 (Paris and Bangalore)
+* **Number of branches in parallel**: 40 
+* **Branches Pattern**: 
+* **Specific Git setup**: 
+* **Main satisfactions**: 
+* **Main pain points**: 
+* **Next best feature**: 
+* **Fun facts**: 
 
 # Your turn 
 
