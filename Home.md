@@ -1,1 +1,2 @@
-Welcome to the git-octopus wiki!
+# Homebrew statistics
+https://bintray.com/homebrew/bottles/git-octopus/view#statistics
